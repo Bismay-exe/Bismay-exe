@@ -1,1 +1,0 @@
-![Alt text](myreadme.png)
